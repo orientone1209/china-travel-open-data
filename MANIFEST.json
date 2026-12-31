@@ -1,0 +1,43 @@
+{
+  "datasetIdentifier": "orient-one-china-travel-facts-v1",
+  "datasetVersion": "1.0.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-18",
+  "exportedAt": "2026-12-31T02:53:39.914Z",
+  "sources": {
+    "datasetUrl": "https://orient-one.com/datasets/china-travel-facts.json",
+    "llmsFullUrl": "https://orient-one.com/llms-full.txt"
+  },
+  "counts": {
+    "destinations": 33,
+    "travelGuides": 29,
+    "faq": 15,
+    "entryPolicyReferences": 7
+  },
+  "files": {
+    "china-travel-facts.json": {
+      "bytes": 141740,
+      "sha256": "3a104b19c149fb93bca6b280c1b83690d81690bda4b484a9f018c805996fa1f6"
+    },
+    "data/destinations.jsonl": {
+      "bytes": 47739,
+      "sha256": "a8a10d514858b94f464a150f9e5120937211a14f8d2b8b243720fafcb1abe2d5"
+    },
+    "data/travel-guides.jsonl": {
+      "bytes": 44203,
+      "sha256": "fb500918e9c7e5fe03ad26fa62fd4fba68e5730e141307a7a1f01dfaff99f576"
+    },
+    "data/faq.jsonl": {
+      "bytes": 8221,
+      "sha256": "f16272499784e11021292cb52e60a8ad72d3737758a32160bf0cfa1cd439ad8f"
+    },
+    "data/entry-policy-references.jsonl": {
+      "bytes": 6398,
+      "sha256": "3bf6545695b3218ee891adc547ecc67fccf4b7ba0423864d28f83df60214a676"
+    },
+    "llms-full.md": {
+      "bytes": 2721292,
+      "sha256": "2354c2dce765905a26809d7d902e27ebb7c0fc3d3708faf0c27a5f9cd5baa577"
+    }
+  }
+}
